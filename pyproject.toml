@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genomics-variant-analyzer"
+version = "1.0.0"
+description = "Annotate, score, classify, filter and report genomic variants from VCF files (stdlib only)"
+authors = [{ name = "Ammar (AI Engineer)" }]
+classifiers = ["License :: OSI Approved :: MIT License"]
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["genomics", "vcf", "variant-annotation", "acmg", "pharmacogenomics"]
+
+[project.scripts]
+genomics-variant-analyzer = "genomics_variant_analyzer.cli:main"
+
+[tool.setuptools]
+packages = ["genomics_variant_analyzer"]
