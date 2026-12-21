@@ -136,3 +136,14 @@ python3 -m unittest discover -s tests -v
 ## License
 
 MIT License.
+
+
+---
+
+## 🖼️ Project Snapshot
+
+![Genomics Variant Analyzer cover](https://capsule-render.vercel.app/api?type=waving&color=0:11998e,100:38ef7d&height=160&section=header&text=Genomics%20Variant%20Analyzer&fontSize=36&fontColor=ffffff&animation=fadeIn)
+
+![Genomics Variant Analyzer repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=genomics-variant-analyzer&theme=tokyonight&hide_border=true)
+
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
