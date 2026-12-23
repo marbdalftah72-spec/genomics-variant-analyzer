@@ -33,7 +33,7 @@ pharmacogenomics, SQLite persistence, and multi-format reporting.
 No installation or dependencies needed:
 
 ```bash
-cd project52-genomics-variant-analyzer
+cd genomics-variant-analyzer
 
 # Built-in demo (12 variants, 3 samples)
 python3 -m genomics_variant_analyzer demo
